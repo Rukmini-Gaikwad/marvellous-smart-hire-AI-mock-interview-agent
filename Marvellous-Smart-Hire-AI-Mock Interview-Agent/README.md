@@ -12,9 +12,9 @@ This project demonstrates the practical implementation of modern AI concepts suc
 
 ---
 
-# Technologies Used 
+# Technologies Used
+```
 ---
-
 Python
 Large Language Models (LLM)
 AI Agents
@@ -22,7 +22,7 @@ Prompt Engineering
 File Handling
 Report Generation
 Object-Oriented Programming (OOP)
-
+```
 ---
 
 # Project Structure 
